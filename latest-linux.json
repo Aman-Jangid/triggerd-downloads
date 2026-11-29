@@ -1,9 +1,9 @@
 {
-  "version": "0.2.10",
+  "version": "0.2.11",
   "channel": "stable",
-  "tag": "linux-v0.2.10",
-  "published_at": "2026-11-29T07:45:49Z",
-  "release_url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/tag/linux-v0.2.10",
+  "tag": "linux-v0.2.11",
+  "published_at": "2026-11-29T13:30:54Z",
+  "release_url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/tag/linux-v0.2.11",
   "repo_url": "https://aman-jangid.github.io/triggerd-downloads",
   "install_script_url": "https://aman-jangid.github.io/triggerd-downloads/install.sh",
   "aur_package": "triggerd-bin",
@@ -11,21 +11,21 @@
   "downloads": {
     "deb": {
       "filename": "TriggerD-linux-amd64.deb",
-      "url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/download/linux-v0.2.10/TriggerD-linux-amd64.deb",
-      "sha256": "39561d64d45e5665260936feef08e615685bb902dc56ce7a14ce86189a34491a",
-      "size": 11470340
+      "url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/download/linux-v0.2.11/TriggerD-linux-amd64.deb",
+      "sha256": "d729a68d58dc3c5fdba718bbdb336d3dc66c30d16ca0b905c389323c8b571f75",
+      "size": 11627324
     },
     "rpm": {
       "filename": "TriggerD-linux-x86_64.rpm",
-      "url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/download/linux-v0.2.10/TriggerD-linux-x86_64.rpm",
-      "sha256": "67b357360a59029849d7ae8358acdd504bc78c98a16a534f73c45c68355b4c2a",
-      "size": 11471812
+      "url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/download/linux-v0.2.11/TriggerD-linux-x86_64.rpm",
+      "sha256": "bd9e4222aeb72bf40e6a845b7b49db37b16ba2761dd79d639720a911c518cd68",
+      "size": 11628599
     },
     "appimage": {
       "filename": "TriggerD-linux-x86_64.AppImage",
-      "url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/download/linux-v0.2.10/TriggerD-linux-x86_64.AppImage",
-      "sha256": "924628bab92223af0fdba1db66755a441c9c8f44538b143d7fece7b3f98ff597",
-      "size": 91060728
+      "url": "https://github.com/Aman-Jangid/triggerd-downloads/releases/download/linux-v0.2.11/TriggerD-linux-x86_64.AppImage",
+      "sha256": "b5dd49e2ea20538c8d1e6812ce5d1b7ca5f77ab6b5de92903e946c229a39da9d",
+      "size": 91199992
     }
   }
 }
